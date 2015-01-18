@@ -1,0 +1,1 @@
+Join the [user community](https://groups.google.com/forum/#!forum/obda-semantika) or follow the development on Twitter [@obda_semantika](https://twitter.com/obda_semantika)
